@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.sakura.planner'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.sakura.planner'
+        minSdk 26
+        targetSdk 35
+        versionCode 4
+        versionName '1.1.3'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
